@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="我的个人作品集 - 展示项目和技能">
+    <title>My Portfolio | 个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">✨ My Portfolio</a>
+            <ul class="nav-menu">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#contact" class="btn btn-small btn-primary">联系我</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">👋 你好，我是</p>
+            <h1 class="hero-title">张三</h1>
+            <p class="hero-subtitle">全栈开发者 / 开源爱好者 / 终身学习者</p>
+            <p class="hero-desc">热爱用代码创造价值，专注于 Web 开发与 AI 应用</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary btn-large">查看项目</a>
+                <a href="#contact" class="btn btn-secondary btn-large">联系我</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-avatar">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="70" r="40" fill="#0066FF" opacity="0.9"/>
+                    <ellipse cx="100" cy="170" rx="60" ry="30" fill="#0066FF" opacity="0.9"/>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">关于我</h2>
+                <p class="section-subtitle">一个热爱技术与生活的开发者</p>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>我是一名拥有 5 年经验的全栈开发者，热衷于用前沿技术构建优秀的 Web 应用。我相信技术的力量可以让世界变得更美好。</p>
+                        <p>工作之余，我喜欢参与开源项目，分享技术文章，以及探索 AI 领域的无限可能。</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">完成项目</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">5年</span>
+                                <span class="stat-label">开发经验</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">1000+</span>
+                                <span class="stat-label">GitHub Stars</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">精选项目</h2>
+                <p class="section-subtitle">最近完成的一些作品</p>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>🤖</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>AI 聊天助手</h3>
+                            <p>基于大语言模型的智能对话应用，支持多轮对话和上下文理解。</p>
+                            <div class="project-tags">
+                                <span>React</span><span>Python</span><span>OpenAI</span>
+                            </div>
+                            <a href="#" class="project-link">了解更多 →</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>📊</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>数据可视化面板</h3>
+                            <p>实时数据监控仪表盘，支持多种图表类型和数据源接入。</p>
+                            <div class="project-tags">
+                                <span>Vue.js</span><span>D3.js</span><span>WebSocket</span>
+                            </div>
+                            <a href="#" class="project-link">了解更多 →</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>🛒</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>电商微服务平台</h3>
+                            <p>基于 Spring Cloud 的分布式电商系统，支持高并发和弹性扩展。</p>
+                            <div class="project-tags">
+                                <span>Java</span><span>Spring Cloud</span><span>K8s</span>
+                            </div>
+                            <a href="#" class="project-link">了解更多 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">技能栈</h2>
+                <p class="section-subtitle">多年积累的技术能力</p>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>🎨 前端开发</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">HTML / CSS</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript / TypeScript</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">React / Vue.js</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>⚙️ 后端开发</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Node.js / Python</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Java / Spring</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">MySQL / Redis / MongoDB</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 82%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>🛠️ DevOps & 工具</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Docker / K8s</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Git / GitHub Actions</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Linux / Shell</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>让我们一起创造</h2>
+                    <p>无论是项目合作、技术交流还是随便聊聊，都欢迎联系我！</p>
+                    <form class="cta-form">
+                        <input type="email" placeholder="输入你的邮箱" required>
+                        <button type="submit" class="btn btn-primary">发送消息</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" title="邮箱">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" title="微信">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 01.213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 00.167-.054l1.903-1.114a.864.864 0 01.717-.098 10.16 10.16 0 002.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 014.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178 1.17 1.17 0 01-1.162-1.178c0-.651.52-1.18 1.162-1.18zm3.87 7.232c-3.376 0-6.092 2.38-6.092 5.314 0 3.034 2.716 5.314 6.092 5.314a6.79 6.79 0 001.994-.28.575.575 0 01.477.066l1.27.742a.218.218 0 00.11.036.197.197 0 00.194-.196.393.393 0 00-.032-.143l-.26-.986a.393.393 0 01.142-.444C21.274 21.782 22.4 20.335 22.4 18.537c0-2.934-2.716-5.314-6.092-5.314zm-1.56 2.4c.429 0 .777.355.777.793a.784.784 0 01-.777.793.784.784 0 01-.777-.793c0-.438.348-.793.777-.793zm3.12 0c.429 0 .777.355.777.793a.784.784 0 01-.777.793.784.784 0 01-.777-.793c0-.438.348-.793.777-.793z"/></svg>
+                        </a>
+                    </div>
+                    <p class="cta-note">我通常会在 24 小时内回复</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 My Portfolio. Made with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
